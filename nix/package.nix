@@ -10,7 +10,7 @@ let
     ../cmd
     ../main.go
   ];
-  baseVersion = "0.8.40";
+  baseVersion = "0.8.41";
   commit = self.shortRev or self.dirtyShortRev or "unknown";
   version = "${baseVersion}-${commit}";
 in
@@ -21,7 +21,7 @@ pkgs.buildGoModule {
     root = ./..;
     fileset = sourceFiles;
   };
-  vendorHash = "sha256-IEAReVzvIw8Qw0qvioiypdtJDHzaYbjpt36Vsvp33po=";
+  vendorHash = "sha256-0BocfmnST20UN4lqwPkHzErtbCNDn0i4rET/7rZB77g=";
 
   env.CGO_ENABLED = 0;
   doCheck = false;
