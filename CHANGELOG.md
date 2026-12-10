@@ -1,3 +1,10 @@
+## [0.8.42](https://github.com/Zebradil/gke-kubeconfiger/compare/0.8.41...0.8.42) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/googleapis/gax-go/v2 to v2.27.1 ([#403](https://github.com/Zebradil/gke-kubeconfiger/issues/403)) ([87d6b30](https://github.com/Zebradil/gke-kubeconfiger/commit/87d6b3013b97385fba7c9d9d15c702ea4c87a22b))
+
 ## [0.8.41](https://github.com/Zebradil/gke-kubeconfiger/compare/0.8.40...0.8.41) (2026-12-02)
 
 
