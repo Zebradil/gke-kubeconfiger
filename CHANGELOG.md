@@ -1,3 +1,10 @@
+## [0.8.43](https://github.com/Zebradil/gke-kubeconfiger/compare/0.8.42...0.8.43) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update module google.golang.org/api to v0.318.0 ([#405](https://github.com/Zebradil/gke-kubeconfiger/issues/405)) ([df4835f](https://github.com/Zebradil/gke-kubeconfiger/commit/df4835fba7bddafb0248f908b103d2f79f908313))
+
 ## [0.8.42](https://github.com/Zebradil/gke-kubeconfiger/compare/0.8.41...0.8.42) (2026-12-10)
 
 
